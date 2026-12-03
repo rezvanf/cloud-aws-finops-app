@@ -1,0 +1,450 @@
+{
+  "ResultsByTime": [
+    {
+      "TimePeriod": {
+        "Start": "2026-11-01",
+        "End": "2026-12-01"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "222222222222",
+            "Amazon Route 53"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "56.5786000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "60.1900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "60.1900000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "222222222222",
+            "Amazon Simple Storage Service"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "5922.7332000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "6300.7800000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "6300.7800000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "222222222222",
+            "Amazon Virtual Private Cloud"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "1363.1504000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "1450.1600000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "1450.1600000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "222222222222",
+            "AmazonCloudWatch"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "2726.7426000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "2900.7900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "2900.7900000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "222222222222",
+            "Elastic Load Balancing"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "1739.7990000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "1850.8500000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "1850.8500000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "333333333333",
+            "Amazon Elastic Compute Cloud - Compute"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "5076.0846000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "5400.0900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "4590.0765000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "333333333333",
+            "Amazon Simple Storage Service"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "301.3452000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "320.5800000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "320.5800000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "444444444444",
+            "AWS Glue"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "1128.1974000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "1200.2100000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "1200.2100000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "444444444444",
+            "Amazon Athena"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "611.2726000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "650.2900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "650.2900000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "444444444444",
+            "Amazon Redshift"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "4794.6110000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "5100.6500000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "5100.6500000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "444444444444",
+            "Amazon Simple Storage Service"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "2115.2256000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "2250.2400000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "2250.2400000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "555555555555",
+            "Amazon Simple Storage Service"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "28.4726000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "30.2900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "30.2900000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "666666666666",
+            "Amazon Bedrock"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "3572.3760000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "3800.4000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "3800.4000000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "666666666666",
+            "Amazon SageMaker"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "1128.2068000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "1200.2200000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "1200.2200000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "777777777777",
+            "Amazon CloudFront"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "170.1306000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "180.9900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "180.9900000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "777777777777",
+            "Amazon Simple Storage Service"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "37.8256000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "40.2400000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "40.2400000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "888888888888",
+            "AWS Security Hub"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "385.4940000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "410.1000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "410.1000000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "888888888888",
+            "Amazon Detective"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "146.1982000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "155.5300000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "155.5300000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "888888888888",
+            "Amazon GuardDuty"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "874.8956000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "930.7400000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "930.7400000000",
+              "Unit": "USD"
+            }
+          }
+        }
+      ],
+      "Estimated": false
+    }
+  ],
+  "DimensionValueAttributes": [
+    {
+      "Value": "111111111111",
+      "Attributes": {
+        "description": "org-management"
+      }
+    },
+    {
+      "Value": "222222222222",
+      "Attributes": {
+        "description": "prod-wealth-platform"
+      }
+    },
+    {
+      "Value": "333333333333",
+      "Attributes": {
+        "description": "dev-sandbox"
+      }
+    },
+    {
+      "Value": "444444444444",
+      "Attributes": {
+        "description": "data-analytics"
+      }
+    },
+    {
+      "Value": "555555555555",
+      "Attributes": {
+        "description": "legacy-crm"
+      }
+    },
+    {
+      "Value": "666666666666",
+      "Attributes": {
+        "description": "new-ai-lab"
+      }
+    },
+    {
+      "Value": "777777777777",
+      "Attributes": {
+        "description": "old-marketing-site"
+      }
+    },
+    {
+      "Value": "888888888888",
+      "Attributes": {
+        "description": "security-tooling"
+      }
+    },
+    {
+      "Value": "999999999999",
+      "Attributes": {
+        "description": "closed-poc"
+      }
+    }
+  ]
+}

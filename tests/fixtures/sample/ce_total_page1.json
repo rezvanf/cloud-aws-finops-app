@@ -1,0 +1,48 @@
+{
+  "ResultsByTime": [
+    {
+      "TimePeriod": {
+        "Start": "2026-10-01",
+        "End": "2026-11-01"
+      },
+      "Total": {
+        "NetAmortizedCost": {
+          "Amount": "87608.9784000000",
+          "Unit": "USD"
+        },
+        "AmortizedCost": {
+          "Amount": "93306.3600000000",
+          "Unit": "USD"
+        },
+        "UnblendedCost": {
+          "Amount": "86616.0690000000",
+          "Unit": "USD"
+        }
+      },
+      "Groups": [],
+      "Estimated": false
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-11-01",
+        "End": "2026-12-01"
+      },
+      "Total": {
+        "NetAmortizedCost": {
+          "Amount": "103502.5960000000",
+          "Unit": "USD"
+        },
+        "AmortizedCost": {
+          "Amount": "110103.4000000000",
+          "Unit": "USD"
+        },
+        "UnblendedCost": {
+          "Amount": "101493.3700000000",
+          "Unit": "USD"
+        }
+      },
+      "Groups": [],
+      "Estimated": false
+    }
+  ]
+}

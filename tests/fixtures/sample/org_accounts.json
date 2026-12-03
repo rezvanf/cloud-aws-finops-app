@@ -1,0 +1,90 @@
+[
+  {
+    "Accounts": [
+      {
+        "Id": "111111111111",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/111111111111",
+        "Email": "aws+org-management@example.com",
+        "Name": "org-management",
+        "Status": "ACTIVE",
+        "State": "ACTIVE",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2019-03-01T09:00:00+00:00"
+      },
+      {
+        "Id": "222222222222",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/222222222222",
+        "Email": "aws+prod-wealth-platform@example.com",
+        "Name": "prod-wealth-platform",
+        "Status": "ACTIVE",
+        "State": "ACTIVE",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2019-04-12T09:00:00+00:00"
+      },
+      {
+        "Id": "333333333333",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/333333333333",
+        "Email": "aws+dev-sandbox@example.com",
+        "Name": "dev-sandbox",
+        "Status": "ACTIVE",
+        "State": "ACTIVE",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2020-01-20T09:00:00+00:00"
+      },
+      {
+        "Id": "444444444444",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/444444444444",
+        "Email": "aws+data-analytics@example.com",
+        "Name": "data-analytics",
+        "Status": "ACTIVE",
+        "State": "ACTIVE",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2021-06-02T09:00:00+00:00"
+      },
+      {
+        "Id": "555555555555",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/555555555555",
+        "Email": "aws+legacy-crm@example.com",
+        "Name": "legacy-crm",
+        "Status": "SUSPENDED",
+        "State": "SUSPENDED",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2019-05-05T09:00:00+00:00"
+      }
+    ]
+  },
+  {
+    "Accounts": [
+      {
+        "Id": "666666666666",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/666666666666",
+        "Email": "aws+new-ai-lab@example.com",
+        "Name": "new-ai-lab",
+        "Status": "ACTIVE",
+        "State": "ACTIVE",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2026-11-04T09:00:00+00:00"
+      },
+      {
+        "Id": "888888888888",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/888888888888",
+        "Email": "aws+security-tooling@example.com",
+        "Name": "security-tooling",
+        "Status": "ACTIVE",
+        "State": "ACTIVE",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2019-03-02T09:00:00+00:00"
+      },
+      {
+        "Id": "999999999999",
+        "Arn": "arn:aws:organizations::111111111111:account/o-example/999999999999",
+        "Email": "aws+closed-poc@example.com",
+        "Name": "closed-poc",
+        "Status": "SUSPENDED",
+        "State": "CLOSED",
+        "JoinedMethod": "CREATED",
+        "JoinedTimestamp": "2022-02-14T09:00:00+00:00"
+      }
+    ]
+  }
+]

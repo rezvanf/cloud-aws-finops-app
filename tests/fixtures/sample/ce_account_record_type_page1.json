@@ -1,0 +1,481 @@
+{
+  "GroupDefinitions": [],
+  "ResultsByTime": [
+    {
+      "TimePeriod": {
+        "Start": "2026-10-01",
+        "End": "2026-11-01"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "111111111111",
+            "Tax"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "850.0000000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "850.0000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "850.0000000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "111111111111",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "4252.4190000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "4523.8500000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "4523.8500000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "222222222222",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "63530.1820000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "67585.3000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "61885.2820000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "333333333333",
+            "Credit"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "-2500.0000000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "-2500.0000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "-2500.0000000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "333333333333",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "5170.9306000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "5500.9900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "4720.8625000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "444444444444",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "13349.4664000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "14201.5600000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "14201.5600000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "555555555555",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "1345.4314000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "1431.3100000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "1221.1645000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "777777777777",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "246.1578000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "261.8700000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "261.8700000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "888888888888",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "1364.3912000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "1451.4800000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "1451.4800000000",
+              "Unit": "USD"
+            }
+          }
+        }
+      ],
+      "Estimated": false
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-11-01",
+        "End": "2026-12-01"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "111111111111",
+            "Tax"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "990.0000000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "990.0000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "990.0000000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "111111111111",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "4686.9152000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "4986.0800000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "4986.0800000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "222222222222",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "78355.3450000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "83356.7500000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "75556.7335000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "333333333333",
+            "Credit"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "-500.0000000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "-500.0000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "-500.0000000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "333333333333",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "5377.4298000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "5720.6700000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "4910.6565000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "444444444444",
+            "Refund"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "-400.0000000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "-400.0000000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "-400.0000000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "444444444444",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "8649.3066000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "9201.3900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "9201.3900000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "555555555555",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "28.4726000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "30.2900000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "30.2900000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "666666666666",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "4700.5828000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "5000.6200000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "5000.6200000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "777777777777",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "207.9562000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "221.2300000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "221.2300000000",
+              "Unit": "USD"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "888888888888",
+            "Usage"
+          ],
+          "Metrics": {
+            "NetAmortizedCost": {
+              "Amount": "1406.5878000000",
+              "Unit": "USD"
+            },
+            "AmortizedCost": {
+              "Amount": "1496.3700000000",
+              "Unit": "USD"
+            },
+            "UnblendedCost": {
+              "Amount": "1496.3700000000",
+              "Unit": "USD"
+            }
+          }
+        }
+      ],
+      "Estimated": false
+    }
+  ],
+  "DimensionValueAttributes": [
+    {
+      "Value": "111111111111",
+      "Attributes": {
+        "description": "org-management"
+      }
+    },
+    {
+      "Value": "222222222222",
+      "Attributes": {
+        "description": "prod-wealth-platform"
+      }
+    },
+    {
+      "Value": "333333333333",
+      "Attributes": {
+        "description": "dev-sandbox"
+      }
+    },
+    {
+      "Value": "444444444444",
+      "Attributes": {
+        "description": "data-analytics"
+      }
+    },
+    {
+      "Value": "555555555555",
+      "Attributes": {
+        "description": "legacy-crm"
+      }
+    },
+    {
+      "Value": "666666666666",
+      "Attributes": {
+        "description": "new-ai-lab"
+      }
+    },
+    {
+      "Value": "777777777777",
+      "Attributes": {
+        "description": "old-marketing-site"
+      }
+    },
+    {
+      "Value": "888888888888",
+      "Attributes": {
+        "description": "security-tooling"
+      }
+    },
+    {
+      "Value": "999999999999",
+      "Attributes": {
+        "description": "closed-poc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "Organization": {
+    "Id": "o-example",
+    "MasterAccountId": "111111111111",
+    "FeatureSet": "ALL"
+  }
+}

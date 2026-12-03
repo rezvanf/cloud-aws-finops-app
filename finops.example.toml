@@ -1,0 +1,17 @@
+# Copy to finops.toml and pass with --config finops.toml
+
+# Headline metric: NetAmortizedCost | AmortizedCost | UnblendedCost | NetUnblendedCost
+metric = "NetAmortizedCost"
+# Org totals shown in the reconciliation appendix (fetched in the same API calls, no extra cost)
+appendix_metrics = ["UnblendedCost", "AmortizedCost", "NetAmortizedCost"]
+currency = "USD"
+top_n = 10
+top_movers = 5
+# Shown as separate adjustment lines, excluded from service rankings
+adjustment_record_types = ["Credit", "Refund", "Tax"]
+reconciliation_tolerance = 0.01
+
+[thresholds]
+# An account is flagged only when its change clears BOTH limits
+pct = 20         # percent
+abs_floor = 500  # currency units

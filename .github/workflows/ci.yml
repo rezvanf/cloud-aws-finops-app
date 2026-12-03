@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# Read-only: this workflow never touches AWS and needs no credentials.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e . pytest
+
+      - name: Unit tests
+        run: pytest -q
+
+      - name: Dry run (prints planned Cost Explorer requests, no AWS calls)
+        run: finops-report run --month 2026-11 --dry-run
+
+      - name: End-to-end report from sample fixtures
+        run: finops-report --plain-logs run --month 2026-11 --fixtures tests/fixtures/sample --out sample-report
+
+      - name: Upload sample report
+        if: matrix.python-version == '3.13'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sample-report-2026-11
+          path: sample-report/2026-11/
+          retention-days: 14

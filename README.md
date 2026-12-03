@@ -1,5 +1,7 @@
 # finops-report
 
+[![CI](https://github.com/rezvanf/cloud-aws-finops-app/actions/workflows/ci.yml/badge.svg)](https://github.com/rezvanf/cloud-aws-finops-app/actions/workflows/ci.yml)
+
 A monthly AWS Organization cost report for the CTO and Finance leads. Run it from the payer (management) account. For the target month and the month before, it produces:
 
 - **Per-account month-on-month figures** for every account in the Organization, including suspended and closed accounts, plus any spend from accounts that have left. Each row has prior, current, absolute and % change, and a flag (`SPIKE`, `DROP`, `NEW`, `STOPPED`) with a one-line explanation of what drove the change.
